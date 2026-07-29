@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Presentación Digital - Leidy Stefanny Guerrero Ruales</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: #f0f0f0; 
+        }
+        .font-playfair { 
+            font-family: 'Playfair Display', serif; 
+        }
+        .button-3d {
+            background: linear-gradient(145deg, #B81F83, #7A1255) !important;
+            box-shadow: 0 4px 10px rgba(184, 31, 131, 0.3), inset 0 1px 1px rgba(255, 200, 240, 0.4) !important;
+            transition: all 0.2s ease-in-out;
+        }
+        .button-3d:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(184, 31, 131, 0.45) !important;
+        }
+        .button-3d:active { 
+            transform: translateY(2px); 
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2) !important; 
+        }
+        .name-color { 
+            color: #B81F83 !important; 
+        }
+        .icon-bg { 
+            background: linear-gradient(145deg, #B81F83, #5E0C42) !important; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.25), inset 0 1px 1px rgba(255,255,255,0.3) !important; 
+        }
+        .install-tab-active { 
+            border-bottom-width: 2px; 
+            border-color: #B81F83; 
+            color: #B81F83; 
+            font-weight: 600;
+        }
+        .course-details { 
+            max-height: 0; 
+            overflow: hidden; 
+            transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out, opacity 0.3s ease-in-out; 
+            opacity: 0;
+        }
+        .course-details.open { 
+            max-height: 800px; 
+            padding-top: 0.75rem; 
+            padding-bottom: 0.75rem; 
+            opacity: 1;
+        }
+        /* Custom scrollbar for popups */
+        .custom-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #B81F83;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen sm:p-4 select-none">
+
+    <div class="w-full sm:max-w-sm mx-auto bg-white rounded-none sm:rounded-3xl overflow-hidden relative shadow-2xl min-h-screen sm:min-h-0">
+        
+        <!-- Action Buttons Bar (Top Floating) -->
+        <a href="#" id="installButton" aria-label="Instalar aplicación" style="background-color: #B81F83 !important;" class="absolute top-4 left-4 z-20 w-12 h-12 border-2 border-white/80 rounded-full flex items-center justify-center text-white hover:scale-105 active:scale-95 transition-all duration-300 shadow-xl">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="7" y="2" width="10" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18" stroke-width="3" stroke-linecap="round"></line>
+            </svg>
+        </a>
+        <a href="tel:+573175147839" aria-label="Llamar directamente" style="background-color: #B81F83 !important;" class="absolute top-4 right-4 z-20 w-12 h-12 border-2 border-white/80 rounded-full flex items-center justify-center text-white hover:scale-105 active:scale-95 transition-all duration-300 shadow-xl">
+            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+            </svg>
+        </a>
+
+        <div class="relative text-center pb-8 bg-white">
+            <div class="absolute top-0 left-0 w-full h-[320px] overflow-hidden">
+                <img 
+                    src="https://i.postimg.cc/W12WkHRn/Whats-App-Image-2026-07-28-at-7-11-23-PM.jpg" 
+                    alt="Leidy Stefanny Guerrero Ruales"
+                    onerror="this.onerror=null; this.src='https://placehold.co/400x500/B81F83/FFFFFF?text=Leidy+Stefanny+Guerrero+Ruales';"
+                    class="w-full h-full object-cover object-top"
+                >
+                <div class="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white via-white/80 to-transparent"></div>
+            </div>
+            
+            <div class="relative z-10 pt-[270px] px-4">
+                <h1 class="font-playfair text-2xl sm:text-3xl tracking-widest uppercase name-color leading-tight">
+                    <span class="block font-light">Leidy Stefanny</span> 
+                    <span class="block font-bold">Guerrero Ruales</span>
+                </h1>
+                <p class="text-xs tracking-[0.2em] text-[#B81F83] mt-2 font-semibold uppercase">Contadora Pública</p>
+                <h2 class="text-2xl font-light text-gray-800 mt-6">¡Bienvenida(o)!</h2>
+            </div>
+        </div>
+
+        <div class="p-6 pt-2 space-y-4 bg-white rounded-b-3xl">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/573175147839" target="_blank" rel="noopener noreferrer" class="relative flex items-center h-14 rounded-full button-3d group">
+                <div class="absolute left-0 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                    <svg class="w-8 h-8 text-white fill-current" viewBox="0 0 24 24">
+                        <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984 0 1.758.459 3.474 1.33 4.982L2 22l5.176-1.338c1.45.79 3.097 1.21 4.825 1.211h.005c5.508 0 9.99-4.479 9.99-9.986 0-2.668-1.038-5.177-2.924-7.062A9.924 9.924 0 0012.012 2zm5.83 14.28c-.246.691-1.229 1.296-1.996 1.365-.526.046-1.212.083-3.52-.863-2.953-1.211-4.852-4.218-5.001-4.415-.145-.197-1.2-1.596-1.2-3.044 0-1.448.756-2.158 1.026-2.451.27-.294.591-.368.788-.368.197 0 .394.002.566.01.185.008.432-.07.676.516.246.591.838 2.043.912 2.19.074.148.123.32.025.516-.098.197-.148.32-.295.492-.148.172-.312.385-.444.516-.148.148-.302.31-.13.606.172.295.765 1.264 1.642 2.046 1.13 1.006 2.081 1.318 2.376 1.465.295.148.468.123.64-.074.172-.197.739-.861.936-1.157.197-.295.394-.246.665-.148.27.098 1.723.813 2.018.96.295.148.492.222.566.344.074.123.074.715-.172 1.406z"/>
+                    </svg>
+                </div>
+                <span class="w-full pl-16 text-center text-white font-medium uppercase text-sm tracking-wider">WhatsApp</span>
+            </a>
+
+            <!-- Horario -->
+            <a href="#" id="scheduleButton" class="relative flex items-center h-14 rounded-full button-3d group">
+                <div class="absolute left-0 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                    <svg class="w-7 h-7 text-white fill-none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                </div>
+                <span class="w-full pl-12 text-center text-white font-medium uppercase text-sm tracking-wider">Horario</span>
+            </a>
+
+            <!-- Asesorías -->
+            <a href="#" id="asesoriasButton" class="relative flex items-center h-14 rounded-full button-3d group">
+                <div class="absolute left-0 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                    <!-- Icono Tributario / Fiscal (Documento e Impuestos) -->
+                    <svg class="w-7 h-7 text-white fill-none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 2h6l5 5v13a2 2 0 01-2 2H6a2 2 0 01-2-2V4a2 2 0 012-2z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 16l6-6"></path>
+                        <circle cx="9.5" cy="10.5" r="1" fill="currentColor"></circle>
+                        <circle cx="14.5" cy="15.5" r="1" fill="currentColor"></circle>
+                    </svg>
+                </div>
+                <span class="w-full pl-12 text-center text-white font-medium uppercase text-sm tracking-wider">Asesorías</span>
+            </a>
+
+            <!-- Compartir QR -->
+            <a href="#" id="qrButton" class="relative flex items-center h-14 rounded-full button-3d group">
+                <div class="absolute left-0 w-16 h-16 rounded-full flex items-center justify-center icon-bg">
+                    <svg class="w-7 h-7 text-white fill-none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                </div>
+                <span class="w-full pl-12 text-center text-white font-medium uppercase text-sm tracking-wider">Compartir QR</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Schedule Popup Modal -->
+    <div id="schedulePopup" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-[#FFFBF5] rounded-2xl p-6 shadow-2xl relative max-w-sm w-full border border-[#B81F83]/20 transform transition-all">
+            <button id="closeSchedulePopup" aria-label="Cerrar horario" class="absolute top-3 right-4 text-[#B81F83] text-3xl font-light hover:opacity-70 transition">&times;</button>
+            <h3 class="text-2xl font-medium mb-5 font-playfair text-[#B81F83] text-center">Nuestro Horario</h3>
+            <div class="space-y-3 text-sm text-gray-700">
+                <div class="flex justify-between items-center border-b border-gray-200 pb-3">
+                    <span class="font-medium">Lunes a Viernes</span> 
+                    <span class="text-[#B81F83] font-semibold bg-pink-50 px-2 py-1 rounded">8:00 AM - 7:00 PM</span>
+                </div>
+                <div class="flex justify-between items-center pb-1">
+                    <span class="font-medium">Sábados</span> 
+                    <span class="text-[#B81F83] font-semibold bg-pink-50 px-2 py-1 rounded">8:00 AM - 2:00 PM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QR Code Popup Modal -->
+    <div id="qrPopup" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-[#FFFBF5] rounded-2xl p-6 text-center shadow-2xl relative max-w-xs w-full border border-[#B81F83]/20">
+            <button id="closeQrPopup" aria-label="Cerrar QR" class="absolute top-2 right-4 text-[#B81F83] text-3xl font-light hover:opacity-70 transition">&times;</button>
+            <h3 class="text-xl font-medium mb-4 font-playfair text-[#B81F83]">Escanea para Compartir</h3>
+            <div class="p-2 bg-white rounded-xl shadow-inner border border-gray-100 mb-2">
+                <img 
+                    src="https://i.postimg.cc/MpqfXCLR/qr-tarjeta.png" 
+                    alt="Código QR de la tarjeta" 
+                    onerror="this.onerror=null; this.src='https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=' + encodeURIComponent(window.location.href);"
+                    class="w-full h-auto rounded-lg mx-auto"
+                >
+            </div>
+            <p class="text-xs text-gray-500 mt-2">Apunta con la cámara de tu celular para abrir este perfil</p>
+        </div>
+    </div>
+
+    <!-- Asesorías Popup Modal -->
+    <div id="asesoriasPopup" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-[#FFFBF5] rounded-2xl p-6 shadow-2xl relative max-w-sm w-full max-h-[85vh] flex flex-col border border-[#B81F83]/20">
+            <button id="closeAsesoriasPopup" aria-label="Cerrar asesorías" class="absolute top-3 right-4 text-[#B81F83] text-3xl font-light hover:opacity-70 transition z-10">&times;</button>
+            <h3 class="text-2xl font-medium mb-4 font-playfair text-[#B81F83] text-center">Asesorías</h3>
+            <div class="space-y-3 overflow-y-auto pr-1 custom-scroll flex-1 py-1">
+                <div class="p-3.5 bg-white rounded-xl border border-gray-200 text-left shadow-sm">
+                    <h4 class="font-bold text-[#B81F83] text-sm mb-1">Asesoría Contable</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Organización, registros contables, preparación de estados financieros y normatividad NIIF.</p>
+                </div>
+                <div class="p-3.5 bg-white rounded-xl border border-gray-200 text-left shadow-sm">
+                    <h4 class="font-bold text-[#B81F83] text-sm mb-1">Asesoría Tributaria</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Planeación fiscal, retención en la fuente, IVA y cumplimiento de obligaciones tributarias.</p>
+                </div>
+                <div class="p-3.5 bg-white rounded-xl border border-gray-200 text-left shadow-sm">
+                    <h4 class="font-bold text-[#B81F83] text-sm mb-1">Asesoría Financiera</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Análisis de flujo de caja, control de costos, presupuestos y estrategias de crecimiento.</p>
+                </div>
+                <div class="p-3.5 bg-white rounded-xl border border-gray-200 text-left shadow-sm">
+                    <h4 class="font-bold text-[#B81F83] text-sm mb-1">Declaraciones de Renta</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Elaboración, revisión y presentación de declaraciones de renta para personas naturales y jurídicas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Installation Popup Modal -->
+    <div id="installPopup" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-[#FFFBF5] rounded-2xl p-6 shadow-2xl relative max-w-sm w-full border border-[#B81F83]/20">
+            <button id="closeInstallPopup" aria-label="Cerrar instalación" class="absolute top-3 right-4 text-[#B81F83] text-3xl font-light hover:opacity-70 transition">&times;</button>
+            <h3 class="text-xl font-medium text-center text-[#B81F83] mb-5 font-playfair">Instalar en Dispositivo</h3>
+            
+            <div class="flex border-b border-gray-200 mb-4">
+                <button id="iosTab" class="flex-1 pb-2 text-center install-tab-active transition-all">iOS</button>
+                <button id="androidTab" class="flex-1 pb-2 text-center text-gray-500 hover:text-[#B81F83] transition-all">Android</button>
+            </div>
+            
+            <div id="iosInstructions" class="text-sm text-gray-700 bg-white p-4 rounded-xl border border-gray-100 leading-relaxed">
+                <p class="flex items-start gap-2">
+                    <span class="text-[#B81F83] font-bold">1.</span> 
+                    <span>Toca el icono de <strong>Compartir</strong> en Safari.</span>
+                </p>
+                <p class="flex items-start gap-2 mt-3">
+                    <span class="text-[#B81F83] font-bold">2.</span> 
+                    <span>Selecciona <strong>"Añadir a pantalla de inicio"</strong>.</span>
+                </p>
+            </div>
+
+            <div id="androidInstructions" class="hidden text-sm text-gray-700 bg-white p-4 rounded-xl border border-gray-100 leading-relaxed">
+                <p class="flex items-start gap-2">
+                    <span class="text-[#B81F83] font-bold">1.</span> 
+                    <span>Toca los <strong>tres puntos</strong> superiores en Chrome.</span>
+                </p>
+                <p class="flex items-start gap-2 mt-3">
+                    <span class="text-[#B81F83] font-bold">2.</span> 
+                    <span>Selecciona <strong>"Añadir a pantalla de inicio"</strong> o <strong>"Instalar aplicación"</strong>.</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Helper functions to manage modal state
+            const openPopup = (id) => {
+                const el = document.getElementById(id);
+                if (el) el.classList.remove('hidden');
+            };
+
+            const closePopup = (id) => {
+                const el = document.getElementById(id);
+                if (el) el.classList.add('hidden');
+            };
+
+            // Modal Trigger Setup
+            const bindModal = (btnId, popupId, closeBtnId) => {
+                const btn = document.getElementById(btnId);
+                const closeBtn = document.getElementById(closeBtnId);
+                
+                if (btn) {
+                    btn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        openPopup(popupId);
+                    });
+                }
+                
+                if (closeBtn) {
+                    closeBtn.addEventListener('click', () => {
+                        closePopup(popupId);
+                    });
+                }
+            };
+
+            // Bind all active popups
+            bindModal('scheduleButton', 'schedulePopup', 'closeSchedulePopup');
+            bindModal('qrButton', 'qrPopup', 'closeQrPopup');
+            bindModal('asesoriasButton', 'asesoriasPopup', 'closeAsesoriasPopup');
+            bindModal('installButton', 'installPopup', 'closeInstallPopup');
+
+            // Close popups on backdrop click
+            ['schedulePopup', 'qrPopup', 'asesoriasPopup', 'installPopup'].forEach(id => {
+                const popup = document.getElementById(id);
+                if (popup) {
+                    popup.addEventListener('click', (e) => {
+                        if (e.target === popup) {
+                            closePopup(id);
+                        }
+                    });
+                }
+            });
+
+            // Installation Tabs Toggle Logic
+            const iosTab = document.getElementById('iosTab');
+            const androidTab = document.getElementById('androidTab');
+            const iosInstructions = document.getElementById('iosInstructions');
+            const androidInstructions = document.getElementById('androidInstructions');
+
+            if (iosTab && androidTab && iosInstructions && androidInstructions) {
+                iosTab.addEventListener('click', () => {
+                    iosInstructions.classList.remove('hidden');
+                    androidInstructions.classList.add('hidden');
+                    iosTab.classList.add('install-tab-active');
+                    iosTab.classList.remove('text-gray-500');
+                    androidTab.classList.remove('install-tab-active');
+                    androidTab.classList.add('text-gray-500');
+                });
+
+                androidTab.addEventListener('click', () => {
+                    androidInstructions.classList.remove('hidden');
+                    iosInstructions.classList.add('hidden');
+                    androidTab.classList.add('install-tab-active');
+                    androidTab.classList.remove('text-gray-500');
+                    iosTab.classList.remove('install-tab-active');
+                    iosTab.classList.add('text-gray-500');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
